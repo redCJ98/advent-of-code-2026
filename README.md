@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/stars-0%2F24-ffd700?style=for-the-badge&logo=starship&logoColor=white" alt="Stars">
+  <img src="https://img.shields.io/badge/stars-2%2F24-ffd700?style=for-the-badge&logo=starship&logoColor=white" alt="Stars">
   <img src="https://img.shields.io/badge/languages-Python%20%7C%20R%20%7C%20MATLAB%20%7C%20Excel-2e8b57?style=for-the-badge" alt="Languages">
 </p>
 
